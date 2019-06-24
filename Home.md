@@ -2,7 +2,7 @@
 
 ### Guides:
 
-* [Node.js](./docs/node.md)
+* [Node.js](../docs/node.md)
 * [Ruby](./docs/ruby.md)
 * [Other environments](./docs/other.md)
 * [Full features guide](./docs/other.md)
