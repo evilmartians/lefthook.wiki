@@ -2,10 +2,10 @@
 
 ### Guides:
 
-* [Node.js](../docs/node.md)
-* [Ruby](./docs/ruby.md)
-* [Other environments](./docs/other.md)
-* [Full features guide](./docs/other.md)
+* [Node.js](https://github.com/Arkweid/lefthook/blob/master/docs/node.md)
+* [Ruby](https://github.com/Arkweid/lefthook/blob/master/docs/ruby.md)
+* [Other environments](https://github.com/Arkweid/lefthook/blob/master/docs/other.md)
+* [Full features guide](https://github.com/Arkweid/lefthook/blob/master/docs/full_guide.md)
 
 ### Migrations from:
 * [Husky](https://github.com/Arkweid/lefthook/wiki/Migration-from-husky)
@@ -13,8 +13,8 @@
 * [Overcommit](https://github.com/Arkweid/lefthook/wiki/Migration-from-overcommit)
 
 ### Examples
-* [Simple script](./examples/scripts)
-* [Full features](./examples/complete)
+* [Simple script](https://github.com/Arkweid/lefthook/tree/master/examples/scripts)
+* [Full features](https://github.com/Arkweid/lefthook/tree/master/examples/complete)
 
 ### Benchmarks
-* [vs Overcommit](https://github.com/Arkweid/lefthook/wiki/Benchmark-lefthook-vs-overcommit) 20% faster
+* [vs Overcommit](https://github.com/Arkweid/lefthook/wiki/Benchmark-lefthook-vs-overcommit) +20% faster
