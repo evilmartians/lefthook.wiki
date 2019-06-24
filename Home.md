@@ -1,5 +1,3 @@
-## Table of content
-
 ### Guides:
 
 * [Node.js](https://github.com/Arkweid/lefthook/blob/master/docs/node.md)
