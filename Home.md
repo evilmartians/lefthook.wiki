@@ -17,4 +17,4 @@
 * [Full features](https://github.com/Arkweid/lefthook/tree/master/examples/complete)
 
 ### Benchmarks
-* [vs Overcommit](https://github.com/Arkweid/lefthook/wiki/Benchmark-lefthook-vs-overcommit) +20% faster
+* [vs Overcommit](https://github.com/Arkweid/lefthook/wiki/Benchmark-lefthook-vs-overcommit)
