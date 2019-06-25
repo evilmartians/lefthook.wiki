@@ -42,3 +42,6 @@ lefthook install && lefthook run pre-commit
 ```bash
 lefthook uninstall && gem uninstall lefthook && overcommit --install
 ```
+
+### More info
+Have a qustions? Check the [wiki](https://github.com/Arkweid/lefthook/wiki).
