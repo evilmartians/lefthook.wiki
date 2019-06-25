@@ -63,3 +63,6 @@ overcommit --run
 
 ## Result
 Lefthook ~20% faster than Overcommit.
+
+### More info
+Have a qustions? Check the [wiki](https://github.com/Arkweid/lefthook/wiki).
