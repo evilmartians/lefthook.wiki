@@ -9,7 +9,7 @@
 * Have 30 direct dependecies
 * Require Node.js for operate
 
-You can solve most of problems with additional packages. For example with `lint-staged`. But even with that your solutin will limited.
+You can solve most of problems with additional packages. For example with `lint-staged`. But even with that your solution was limited.
 
 ### Husky + lint-staged
 * Can`t customize list of files for commands(works only with stashed files)
