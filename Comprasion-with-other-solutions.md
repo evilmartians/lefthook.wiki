@@ -27,3 +27,5 @@ You can solve most of problems with additional packages. For example with `lint-
 * Have 2 direct dependecies
 * Require Ruby to operate
 * Change default output from commands
+
+Also all of them haven`t a tag system, can`t wrap commands into docker, can`t works with script files.
