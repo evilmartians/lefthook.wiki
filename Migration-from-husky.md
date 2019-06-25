@@ -43,3 +43,6 @@ pre-push:
 ```bash
 npx lefthook uninstall && npm uninstall @arkweid/lefthook && npm install husky --save-dev
 ```
+
+### More info
+Have a qustions? Check the [wiki](https://github.com/Arkweid/lefthook/wiki).
