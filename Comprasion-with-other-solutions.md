@@ -7,7 +7,7 @@
 * Can`t filter files
 * Littering .git/hooks directory with a lot of unnecesary files
 * Have 30 direct dependecies
-* Require Node.js for operate
+* Require Node.js to operate
 
 You can solve most of problems with additional packages. For example with `lint-staged`. But even with that your solution was limited.
 
@@ -16,7 +16,7 @@ You can solve most of problems with additional packages. For example with `lint-
 * In general works only with pre-commit hook
 * Littering .git/hooks directory with a lot of unnecesary files
 * Have 80 direct dependecies
-* Require Node.js for operate
+* Require Node.js to operate
 
 ### Overcommit
 * Not flexible, using prebuilded hooks
@@ -25,5 +25,5 @@ You can solve most of problems with additional packages. For example with `lint-
 * Can`t filter files
 * Littering .git/hooks directory with a lot of unnecesary files
 * Have 2 direct dependecies
-* Require Ruby for operate
+* Require Ruby to operate
 * Change default output from commands
