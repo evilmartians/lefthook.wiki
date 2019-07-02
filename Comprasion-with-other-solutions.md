@@ -5,8 +5,8 @@
 * Can`t run several commands without bash syntax
 * Can`t customize list of files for commands
 * Can`t filter files
-* Littering .git/hooks directory with a lot of unnecesary files
-* Have 30 direct dependecies
+* Littering .git/hooks directory with a lot of unnecessary files
+* Have 30 direct dependencies
 * Require Node.js to operate
 
 You can solve most of problems with additional packages. For example with `lint-staged`. But even with that your solution was limited.
