@@ -28,7 +28,7 @@ You can solve most of problems with additional packages. For example with `lint-
 * Require Ruby to operate
 * Change default output from commands
 
-Also all of them haven`t a tag system, can`t wrap commands into docker, can`t works with script files.
+Also all of them haven't a tag system, can't wrap commands into docker, can't works with script files.
 
 ### More info
 Have a qustions? Check the [wiki](https://github.com/Arkweid/lefthook/wiki).
