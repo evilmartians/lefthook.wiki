@@ -1,4 +1,4 @@
-Benchmark based on [discourse](https://github.com/discourse/discourse/blob/master/.travis.yml#L77-L83) project.
+Benchmark based on [discourse](https://github.com/discourse/discourse/blob/10b94e4530188931018e03755131cc67172d86c1/.travis.yml#L77-L83) project.
 We take all commands from Travis CI.
 
 ## Lefthook
