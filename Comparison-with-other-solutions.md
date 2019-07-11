@@ -1,6 +1,6 @@
 ## Comprasion with Lefthook
 
-### Husky
+### [Husky](https://github.com/typicode/husky)
 * Can`t run commands in parallel
 * Can`t run several commands without bash syntax
 * Can`t customize list of files for commands
@@ -11,14 +11,14 @@
 
 You can solve most of problems with additional packages. For example with `lint-staged`. But even with that your solution was limited.
 
-### Husky + lint-staged
+### Husky + [lint-staged](https://github.com/okonet/lint-staged)
 * Can`t customize list of files for commands(works only with stashed files)
 * In general works only with pre-commit hook
 * Littering .git/hooks directory with a lot of unnecesary files
 * Have 80 direct dependecies
 * Require Node.js to operate
 
-### Overcommit
+### [Overcommit](https://github.com/sds/overcommit)
 * Not flexible, using prebuilded hooks
 * 20% slower in parallel execution
 * Can`t customize list of files for commands
@@ -28,7 +28,13 @@ You can solve most of problems with additional packages. For example with `lint-
 * Require Ruby to operate
 * Change default output from commands
 
-Also all of them haven't a tag system, can't wrap commands into docker, can't works with script files.
+### [pre-commit](https://github.com/pre-commit/pre-commit)
+
+* Require python runtime
+* Verbose config
+* Not very clear documentation
+* Slow(3x)
+* Breaks original output from commands
 
 ### More info
 Have a qustions? Check the [wiki](https://github.com/Arkweid/lefthook/wiki).
