@@ -12,15 +12,15 @@ pre-commit:
     danger:
       run: bundle exec danger
     eslint-assets:
-      run: npx yarn eslint --ext .es6 app/assets/javascripts
+      run: yarn eslint --ext .es6 app/assets/javascripts
     eslint-test:
-      run: npx yarn eslint --ext .es6 test/javascripts
+      run: yarn eslint --ext .es6 test/javascripts
     eslint-plugins-assets:
-      run: npx yarn eslint --ext .es6 plugins/**/assets/javascripts
+      run: yarn eslint --ext .es6 plugins/**/assets/javascripts
     eslint-plugins-test:
-      run: npx yarn eslint --ext .es6 plugins/**/test/javascripts
+      run: yarn eslint --ext .es6 plugins/**/test/javascripts
     eslint-assets-tests:
-      run: npx yarn eslint app/assets/javascripts test/javascripts
+      run: yarn eslint app/assets/javascripts test/javascripts
 
 ```
 
