@@ -4,6 +4,7 @@
 * [Ruby](https://github.com/Arkweid/lefthook/blob/master/docs/ruby.md)
 * [Other environments](https://github.com/Arkweid/lefthook/blob/master/docs/other.md)
 * [Full features guide](https://github.com/Arkweid/lefthook/blob/master/docs/full_guide.md)
+* [Troubleshooting](https://github.com/Arkweid/lefthook/wiki/Troubleshooting)
 
 ### Migrations from:
 * [Husky](https://github.com/Arkweid/lefthook/wiki/Migration-from-husky)
