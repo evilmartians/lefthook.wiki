@@ -8,6 +8,24 @@ lefthook install -a
 lefthook install -f
 ```
 
+### SKIP. NO FILES FOR INSPECTING
+This means that after filtering the git files, nothing remains.
+You can debug filtres by `-v` flag. Like this:
+```
+lefthook -v run pre-commit
+```
+
+This also happens often for fresh repositories. Just commit something.
+
+Or you can add option `skip_empty: false` to igrore filter process.
+```
+pre-commit:
+  commands:
+    echo:
+      skip_empty: false
+      run: echo Yay
+```
+
 ### How to upgrade
 In most situations just reinstall hooks:
 ```
