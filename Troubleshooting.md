@@ -31,3 +31,6 @@ In most situations just reinstall hooks:
 ```
 lefthook install -a
 ```
+
+### RuboCop ignore my config
+If using `all_files` with RuboCop, it will ignore RuboCop's `Exclude` configuration setting. To avoid this, pass `--force-exclusion`.
