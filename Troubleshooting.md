@@ -1,4 +1,4 @@
-### Hooks doesn't run
+### Hooks don't run
 Reinstall reinstall hooks:
 ```bash
 # This command completely refresh .git/hooks directory
@@ -6,6 +6,15 @@ lefthook install -a
 
 # Or if you have important files in .git/hooks directory
 lefthook install -f
+```
+
+If it does not help—make sure `core.hooksPath` is not overridden globally:
+
+```bash
+$ git config --global --get core.hooksPath
+
+# clear global hooksPath
+git config --global --unset core.hooksPath
 ```
 
 ### SKIP. NO FILES FOR INSPECTING
