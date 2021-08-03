@@ -39,6 +39,12 @@ pre-push:
       run: npm test
 ```
 
+5. Change hooks path back to default:
+
+```sh
+git config --unset core.hooksPath
+```
+
 4. (optional) Unhappy? Want to revert?
 ```bash
 npx lefthook uninstall && npm uninstall @arkweid/lefthook && npm install husky --save-dev
