@@ -34,7 +34,7 @@ pre-commit:
   commands:
     eslint:
       glob: "*.{js,jsx}"
-      run: npx eslint {staged_files}
+      run: npx eslint {staged_files} && git add {staged_files}
 ```
 
 4. (optional) Unhappy? Want to revert?
