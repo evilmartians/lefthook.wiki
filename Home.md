@@ -1,9 +1,9 @@
 ### Guides:
 
-* [Node.js](https://github.com/Arkweid/lefthook/blob/master/docs/node.md)
-* [Ruby](https://github.com/Arkweid/lefthook/blob/master/docs/ruby.md)
-* [Other environments](https://github.com/Arkweid/lefthook/blob/master/docs/other.md)
-* [Full features guide](https://github.com/Arkweid/lefthook/blob/master/docs/full_guide.md)
+* [Node.js](https://github.com/evilmartians/lefthook/blob/master/docs/install.md#node)
+* [Ruby](https://github.com/evilmartians/lefthook/blob/master/docs/install.md#ruby)
+* [Other environments](https://github.com/evilmartians/lefthook/blob/master/docs/install.md#install-lefthook)
+* [Full features guide](https://github.com/evilmartians/lefthook/blob/master/docs/configuration.md)
 * [Troubleshooting](https://github.com/Arkweid/lefthook/wiki/Troubleshooting)
 
 ### Migrations from:
@@ -12,8 +12,8 @@
 * [Overcommit](https://github.com/Arkweid/lefthook/wiki/Migration-from-overcommit)
 
 ### Examples
-* [Simple script](https://github.com/Arkweid/lefthook/tree/master/examples/scripts)
-* [Full features](https://github.com/Arkweid/lefthook/tree/master/examples/complete)
+* [Simple](https://github.com/evilmartians/lefthook/blob/master/examples/verbose/lefthook.yml)
+* [Full features](https://github.com/evilmartians/lefthook/blob/master/examples/complete/lefthook.yml)
 
 ### Benchmarks
 * [vs Overcommit](https://github.com/Arkweid/lefthook/wiki/Benchmark-lefthook-vs-overcommit)
